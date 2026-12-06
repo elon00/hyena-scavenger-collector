@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hyena_scavenger_collector_reentrancy_blocked
+#print axioms hyena_scavenger_collector_underpaid_rejected
+#print axioms hyena_scavenger_collector_zero_owner_rejected
+#print axioms hyena_scavenger_collector_mint_preserves_cap
+#print axioms hyena_scavenger_collector_mint_conserves_supply_diff
+end LeanVerify
